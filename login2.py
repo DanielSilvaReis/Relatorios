@@ -1,10 +1,10 @@
 import pyodbc
 import pandas as pd
 
-server = '127.0.0.1'
-database = 'ciahering_hml'
-username = 'wise'
-password = 'Q?i#~3MS\hD\=sX'
+server = '@'
+database = '@'
+username = '@'
+password = '@'
 driver = '{ODBC Driver 17 for SQL Server}'
 
 conn_str = f'DRIVER={driver};SERVER={server};DATABASE={database};UID={username};PWD={password}'
